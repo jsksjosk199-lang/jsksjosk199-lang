@@ -1,22 +1,27 @@
-# Practical AI workflows, with verifiable results
+# Open-source tools for subtitles and developer docs
 
-I maintain open-source tools for creators and small teams: turn repetitive work into reusable Agent Skills, review subtitles and AI-generated files locally, and test developer documentation before release.
+I build tools for video editors, translators and people who maintain software documentation.
 
-**Open to scoped AI automation and integration inquiries.** Start with one actual workflow and a measurable result.
+## [Caption Pace](https://github.com/jsksjosk199-lang/caption-pace)
+
+YouTube auto-captions often carry the previous line into the next cue. [Try the six-line example](https://jsksjosk199-lang.github.io/caption-pace/youtube-subtitle-cleaner/) to turn it into three lines of dialogue, review each cut and download a transcript. Everything runs in your browser.
+
+[**Clean subtitles**](https://jsksjosk199-lang.github.io/caption-pace/youtube-subtitle-cleaner/) · [**Check timing**](https://jsksjosk199-lang.github.io/caption-pace/?example=video) · [**中文去重工具**](https://jsksjosk199-lang.github.io/caption-pace/zh/youtube-subtitle-cleaner/) · [Source code](https://github.com/jsksjosk199-lang/caption-pace)
+
+[![Rolling captions before and after cleanup](https://raw.githubusercontent.com/jsksjosk199-lang/caption-pace/main/site/cleaner-card.png)](https://jsksjosk199-lang.github.io/caption-pace/youtube-subtitle-cleaner/)
 
 [Discuss a project / 提交合作需求](https://github.com/jsksjosk199-lang/jsksjosk199-lang/issues/new?template=collaboration.yml) · [中文介绍](#中文介绍)
 
-## Try the tools
+## More tools
 
 | Project | What it helps you do | Start here |
 | --- | --- | --- |
-| **[Voiceprint to Skill](https://github.com/jsksjosk199-lang/voiceprint-to-skill)** | Turn your own or authorized writing samples into reusable writing rules and Agent Skills. | [Synthetic sample](https://github.com/jsksjosk199-lang/voiceprint-to-skill/blob/main/examples/authorized-sample.md) · [Customization services](https://github.com/jsksjosk199-lang/voiceprint-to-skill#代做服务) |
-| **[Caption Pace](https://github.com/jsksjosk199-lang/caption-pace)** | Check SRT/WebVTT timing, overlaps and readability; export a shareable review without uploading subtitle files. | [Browser checker](https://jsksjosk199-lang.github.io/caption-pace/) · [Measured Chinese and custom-CPS review](https://github.com/jsksjosk199-lang/caption-pace/tree/main/examples/localized-subtitle-qa) |
-| **[Artifact Acceptance](https://github.com/jsksjosk199-lang/artifact-acceptance)** | Verify promised deliverables, file contents and transfer integrity against a repeatable contract. | [Interactive demo](https://jsksjosk199-lang.github.io/artifact-acceptance/) · [Starter contract](https://jsksjosk199-lang.github.io/artifact-acceptance/contract.html) |
 | **[Readme Replay](https://github.com/jsksjosk199-lang/readme-replay)** | Replay one reviewed quickstart at pinned Git commits and catch stale documentation commands. | [Demo](https://jsksjosk199-lang.github.io/readme-replay/) · [Independent test report](https://github.com/jsksjosk199-lang/readme-replay/issues/1#issuecomment-7475410220) |
+| **[Artifact Acceptance](https://github.com/jsksjosk199-lang/artifact-acceptance)** | Verify promised deliverables, file contents and transfer integrity against a repeatable contract. | [Interactive demo](https://jsksjosk199-lang.github.io/artifact-acceptance/) · [Starter contract](https://jsksjosk199-lang.github.io/artifact-acceptance/contract.html) |
+| **[Voiceprint to Skill](https://github.com/jsksjosk199-lang/voiceprint-to-skill)** | Turn your own or authorized writing samples into reusable writing rules and Agent Skills. | [Synthetic sample](https://github.com/jsksjosk199-lang/voiceprint-to-skill/blob/main/examples/authorized-sample.md) · [Customization services](https://github.com/jsksjosk199-lang/voiceprint-to-skill#代做服务) |
 | **[HoldTalk](https://github.com/jsksjosk199-lang/holdtalk)** | Windows push-to-talk input using the upstream SenseVoice model; local recognition by default. | [English guide](https://github.com/jsksjosk199-lang/holdtalk/blob/main/README.en.md) · [Model and license notices](https://github.com/jsksjosk199-lang/holdtalk/blob/main/NOTICE.md) |
 
-More focused utilities: [Subtitle Bridge](https://github.com/jsksjosk199-lang/subtitle-bridge) for localized subtitle alignment · [Image Review Packet](https://github.com/jsksjosk199-lang/image-review-packet) for offline image review · [Release Docs Check](https://github.com/jsksjosk199-lang/release-docs-check) for local documentation links.
+I also maintain [Subtitle Bridge](https://github.com/jsksjosk199-lang/subtitle-bridge) for localized subtitle alignment · [Image Review Packet](https://github.com/jsksjosk199-lang/image-review-packet) for offline image review · [Release Docs Check](https://github.com/jsksjosk199-lang/release-docs-check) for local documentation links.
 
 ## Work with me
 
@@ -33,11 +38,11 @@ More focused utilities: [Subtitle Bridge](https://github.com/jsksjosk199-lang/su
 
 ## 中文介绍
 
-我维护面向创作者、小团队和开发者的开源 AI 工作流工具。重点是把重复工作变成**可以实际运行、检查和复用**的流程，而不是只有一份演示效果。
+我做了 [Caption Pace](https://github.com/jsksjosk199-lang/caption-pace)，让做视频的人在本机整理字幕。可以先[用三句台词试试自动去重](https://jsksjosk199-lang.github.io/caption-pace/zh/youtube-subtitle-cleaner/)，再[对照视频检查字幕重叠](https://jsksjosk199-lang.github.io/caption-pace/zh/?example=video)。
 
-- **写作 Skill 定制：** 从自有或已授权的语料提炼写作规则，提供 Skill、使用说明及独立试写。
-- **视频字幕处理：** 检查 SRT/WebVTT 的读速、重叠和时间结构，生成可审阅的报告。可直接[试用中文检查器](https://jsksjosk199-lang.github.io/caption-pace/zh/)。
-- **文件交付验收：** 自定义文件和数据交付标准，用自动检查与凭证确认交付。
-- **技术文档与自动化：** 将可信 README 示例变成可复现的测试和持续检查。
+- **写作 Skill 定制**　 从自有或已授权的语料提炼写作规则，提供 Skill、使用说明及独立试写。
+- **视频字幕处理**　 检查 SRT/WebVTT 的读速、重叠和时间结构，生成可审阅的报告。可直接[试用中文检查器](https://jsksjosk199-lang.github.io/caption-pace/zh/)。
+- **文件交付验收**　 自定义文件和数据交付标准，用自动检查与凭证确认交付。
+- **技术文档与自动化**　 将可信 README 示例变成可复现的测试和持续检查。
 
-**[提交项目合作需求](https://github.com/jsksjosk199-lang/jsksjosk199-lang/issues/new?template=collaboration.yml)**：先说明现有流程、痛点和期望交付，再讨论小范围试点。请不要在公开 Issue 提交私密资料；合作范围、报价和交付时间另行沟通。
+欢迎[提交项目合作需求](https://github.com/jsksjosk199-lang/jsksjosk199-lang/issues/new?template=collaboration.yml)，请简述现有流程和期望交付。公开 Issue 里只放可公开的示例，具体范围、报价和时间另行沟通。
