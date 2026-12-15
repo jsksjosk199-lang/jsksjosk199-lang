@@ -2,6 +2,11 @@
 
 I build tools for video editors, translators and people who maintain software documentation.
 
+## Two things to try · 两个可直接试用的例子
+
+- **Readme Replay:** Bash Handbook's `echo now` and `echo $now` both exited 0. Only the second printed the time. [See how Replay caught the difference](https://github.com/jsksjosk199-lang/readme-replay/blob/main/docs/field-test.md#a-one-character-documentation-fix).
+- **Caption Pace:** 「等云散开。」只说了一遍，却在滚动字幕里出现三次。[打开中文示例](https://jsksjosk199-lang.github.io/caption-pace/zh/youtube-subtitle-cleaner/)，看 6 行怎么变成 3 行，再点「恢复」找回一行。不用上传文件。
+
 ## [Caption Pace](https://github.com/jsksjosk199-lang/caption-pace)
 
 YouTube auto-captions often carry the previous line into the next cue. [Try the six-line example](https://jsksjosk199-lang.github.io/caption-pace/youtube-subtitle-cleaner/) to turn it into three lines of dialogue, review each cut and download a transcript. Everything runs in your browser.
