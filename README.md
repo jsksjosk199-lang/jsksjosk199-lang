@@ -2,10 +2,10 @@
 
 I build tools for video editors, translators and people who maintain software documentation.
 
-## Two things to try · 两个可直接试用的例子
+## Try two examples in your browser · 两个免安装示例
 
-- **Readme Replay:** Bash Handbook's `echo now` and `echo $now` both exited 0. Only the second printed the time. [See how Replay caught the difference](https://github.com/jsksjosk199-lang/readme-replay/blob/main/docs/field-test.md#a-one-character-documentation-fix).
-- **Caption Pace:** 「等云散开。」只说了一遍，却在滚动字幕里出现三次。[打开中文示例](https://jsksjosk199-lang.github.io/caption-pace/zh/youtube-subtitle-cleaner/)，看 6 行怎么变成 3 行，再点「恢复」找回一行。不用上传文件。
+- **[Caption Pace · 整理自动字幕](https://jsksjosk199-lang.github.io/caption-pace/zh/youtube-subtitle-cleaner/)**  「等云散开。」只说了一遍，却在字幕里出现三次。看 6 行变成 3 行，再恢复 `00:00:04.000` 那一行，展开「检查时间轴和读速」，看看只停留 10 毫秒的字幕会怎样。[English demo](https://jsksjosk199-lang.github.io/caption-pace/youtube-subtitle-cleaner/)
+- **[Readme Replay · Check a command’s output](https://jsksjosk199-lang.github.io/readme-replay/#try-output)**  The sample prints `ready`, but the count is missing. Add `total=3` on the next line to make both checks pass. The preview compares text locally without running any command. [中文试用](https://jsksjosk199-lang.github.io/readme-replay/?lang=zh#try-output)
 
 ## [Caption Pace](https://github.com/jsksjosk199-lang/caption-pace)
 
@@ -21,12 +21,12 @@ YouTube auto-captions often carry the previous line into the next cue. [Try the 
 
 | Project | What it helps you do | Start here |
 | --- | --- | --- |
-| **[Readme Replay](https://github.com/jsksjosk199-lang/readme-replay)** | Replay one reviewed quickstart at pinned Git commits and catch stale documentation commands. | [Demo](https://jsksjosk199-lang.github.io/readme-replay/) · [Independent test report](https://github.com/jsksjosk199-lang/readme-replay/issues/1#issuecomment-7475410220) |
+| **[Readme Replay](https://github.com/jsksjosk199-lang/readme-replay)** | Replay a reviewed quickstart at pinned Git commits. In Bash Handbook, `echo now` and `echo $now` both exited 0. Only the second printed the time. | [Real example](https://github.com/jsksjosk199-lang/readme-replay/blob/main/docs/field-test.md#a-one-character-documentation-fix) · [Installation report](https://github.com/jsksjosk199-lang/readme-replay/issues/1#issuecomment-7475410220) |
 | **[Artifact Acceptance](https://github.com/jsksjosk199-lang/artifact-acceptance)** | Verify promised deliverables, file contents and transfer integrity against a repeatable contract. | [Interactive demo](https://jsksjosk199-lang.github.io/artifact-acceptance/) · [Starter contract](https://jsksjosk199-lang.github.io/artifact-acceptance/contract.html) |
 | **[Voiceprint to Skill](https://github.com/jsksjosk199-lang/voiceprint-to-skill)** | Turn your own or authorized writing samples into reusable writing rules and Agent Skills. | [Synthetic sample](https://github.com/jsksjosk199-lang/voiceprint-to-skill/blob/main/examples/authorized-sample.md) · [Customization services](https://github.com/jsksjosk199-lang/voiceprint-to-skill#代做服务) |
 | **[HoldTalk](https://github.com/jsksjosk199-lang/holdtalk)** | Windows push-to-talk input using the upstream SenseVoice model; local recognition by default. | [English guide](https://github.com/jsksjosk199-lang/holdtalk/blob/main/README.en.md) · [Model and license notices](https://github.com/jsksjosk199-lang/holdtalk/blob/main/NOTICE.md) |
 
-I also maintain [Subtitle Bridge](https://github.com/jsksjosk199-lang/subtitle-bridge) for localized subtitle alignment · [Image Review Packet](https://github.com/jsksjosk199-lang/image-review-packet) for offline image review · [Release Docs Check](https://github.com/jsksjosk199-lang/release-docs-check) for local documentation links.
+I also maintain [Subtitle Bridge](https://github.com/jsksjosk199-lang/subtitle-bridge) for localized subtitle alignment, [Image Review Packet](https://github.com/jsksjosk199-lang/image-review-packet) for offline image review and [Release Docs Check](https://github.com/jsksjosk199-lang/release-docs-check) for local documentation links. [Browse ten handoff and review skills by task](https://jsksjosk199-lang.github.io/artifact-acceptance/skills.html).
 
 ## Work with me
 
@@ -44,6 +44,8 @@ I also maintain [Subtitle Bridge](https://github.com/jsksjosk199-lang/subtitle-b
 ## 中文介绍
 
 我做了 [Caption Pace](https://github.com/jsksjosk199-lang/caption-pace)，让做视频的人在本机整理字幕。可以先[用三句台词试试自动去重](https://jsksjosk199-lang.github.io/caption-pace/zh/youtube-subtitle-cleaner/)，再[对照视频检查字幕重叠](https://jsksjosk199-lang.github.io/caption-pace/zh/?example=video)。
+
+如果你常给别人交文件，可以[按任务查找 10 个开源验收工具](https://jsksjosk199-lang.github.io/artifact-acceptance/skills-zh.html)，比如检查 PPT 的可编辑对象、Word 里遗留的批注，或两份字幕的时间偏移。另有 [Word / WPS 月报分页修复](https://github.com/jsksjosk199-lang/docx-pagebreak-skill) 和 [EOVS 比赛复盘](https://github.com/jsksjosk199-lang/eovs-retro-skill)，两个项目都附带合成案例。
 
 - **写作 Skill 定制**　 从自有或已授权的语料提炼写作规则，提供 Skill、使用说明及独立试写。
 - **视频字幕处理**　 检查 SRT/WebVTT 的读速、重叠和时间结构，生成可审阅的报告。可直接[试用中文检查器](https://jsksjosk199-lang.github.io/caption-pace/zh/)。
