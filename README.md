@@ -2,8 +2,9 @@
 
 I build tools for video editors, translators and people who maintain software documentation.
 
-## Try two examples in your browser · 两个免安装示例
+## Try three examples in your browser · 三个免安装示例
 
+- **[Runfilm · AI 跑完测试又改了代码吗？](https://jsksjosk199-lang.github.io/runfilm/challenge.html?lang=zh)**　两次编程都查看 3 次、编辑 3 次、测试 1 次。哪一次在测试之后还改了两次？[Try the seven-call challenge](https://jsksjosk199-lang.github.io/runfilm/challenge.html?lang=en) · [Replay Codex and Claude Code logs locally](https://github.com/jsksjosk199-lang/runfilm)
 - **[Caption Pace · 试用两份字幕](https://jsksjosk199-lang.github.io/caption-pace/zh/youtube-subtitle-cleaner/?example=batch)**　同样是重复的台词，滚动字幕从 6 行变成 3 行，人物连说的两声“等等！”却都保留。[看 18 秒演示，下载原件和结果](https://jsksjosk199-lang.github.io/caption-pace/zh/demo/cleaner/) · [English demo](https://jsksjosk199-lang.github.io/caption-pace/youtube-subtitle-cleaner/?example=batch)
 - **[Readme Replay · Check a command’s output](https://jsksjosk199-lang.github.io/readme-replay/#try-output)**  The sample prints `ready`, but the count is missing. Add `total=3` on the next line to make both checks pass. The preview compares text locally without running any command. [中文试用](https://jsksjosk199-lang.github.io/readme-replay/?lang=zh#try-output)
 
