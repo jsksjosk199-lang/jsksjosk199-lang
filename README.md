@@ -4,16 +4,16 @@ I build tools for video editors, translators and people who maintain software do
 
 ## Try two examples in your browser · 两个免安装示例
 
-- **[Caption Pace · 整理自动字幕](https://jsksjosk199-lang.github.io/caption-pace/zh/youtube-subtitle-cleaner/)**  「等云散开。」只说了一遍，却在字幕里出现三次。看 6 行变成 3 行，再恢复 `00:00:04.000` 那一行，展开「检查时间轴和读速」，看看只停留 10 毫秒的字幕会怎样。[English demo](https://jsksjosk199-lang.github.io/caption-pace/youtube-subtitle-cleaner/)
+- **[Caption Pace · 试用两份字幕](https://jsksjosk199-lang.github.io/caption-pace/zh/youtube-subtitle-cleaner/?example=batch)**　同样是重复的台词，滚动字幕从 6 行变成 3 行，人物连说的两声“等等！”却都保留。[看 18 秒演示，下载原件和结果](https://jsksjosk199-lang.github.io/caption-pace/zh/demo/cleaner/) · [English demo](https://jsksjosk199-lang.github.io/caption-pace/youtube-subtitle-cleaner/?example=batch)
 - **[Readme Replay · Check a command’s output](https://jsksjosk199-lang.github.io/readme-replay/#try-output)**  The sample prints `ready`, but the count is missing. Add `total=3` on the next line to make both checks pass. The preview compares text locally without running any command. [中文试用](https://jsksjosk199-lang.github.io/readme-replay/?lang=zh#try-output)
 
 ## [Caption Pace](https://github.com/jsksjosk199-lang/caption-pace)
 
-YouTube auto-captions often carry the previous line into the next cue. [Try the six-line example](https://jsksjosk199-lang.github.io/caption-pace/youtube-subtitle-cleaner/) to turn it into three lines of dialogue, review each cut and download a transcript. Everything runs in your browser.
+The first example repeats a line as YouTube captions roll. The second says “Wait!” twice. Compare both results, restore individual lines or turn up to 20 files into transcripts and timed copies in a single ZIP. Your subtitles stay on your device.
 
-[**Clean subtitles**](https://jsksjosk199-lang.github.io/caption-pace/youtube-subtitle-cleaner/) · [**Check timing**](https://jsksjosk199-lang.github.io/caption-pace/?example=video) · [**中文去重工具**](https://jsksjosk199-lang.github.io/caption-pace/zh/youtube-subtitle-cleaner/) · [Source code](https://github.com/jsksjosk199-lang/caption-pace)
+[**Try both files**](https://jsksjosk199-lang.github.io/caption-pace/youtube-subtitle-cleaner/?example=batch) · [18-second demo](https://jsksjosk199-lang.github.io/caption-pace/demo/cleaner/) · [Python and yt-dlp](https://github.com/jsksjosk199-lang/caption-pace/blob/v0.10.0/docs/yt-dlp.md) · [Check timing](https://jsksjosk199-lang.github.io/caption-pace/?example=video) · [中文去重工具](https://jsksjosk199-lang.github.io/caption-pace/zh/youtube-subtitle-cleaner/?example=batch) · [Source code](https://github.com/jsksjosk199-lang/caption-pace)
 
-[![Rolling captions before and after cleanup](https://raw.githubusercontent.com/jsksjosk199-lang/caption-pace/main/site/cleaner-card.png)](https://jsksjosk199-lang.github.io/caption-pace/youtube-subtitle-cleaner/)
+[![Two caption tracks. Six lines become three in the first. Both calls of “Wait!” remain in the second.](https://raw.githubusercontent.com/jsksjosk199-lang/caption-pace/v0.10.0/docs/batch-preview.png)](https://jsksjosk199-lang.github.io/caption-pace/youtube-subtitle-cleaner/?example=batch)
 
 [Discuss a project / 提交合作需求](https://github.com/jsksjosk199-lang/jsksjosk199-lang/issues/new?template=collaboration.yml) · [中文介绍](#中文介绍)
 
