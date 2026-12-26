@@ -1,22 +1,23 @@
 name: "Project inquiry · 合作需求"
-description: "Discuss a small AI workflow, tool integration, or pilot. Public information only."
+description: "Start with a task and the result you need. 请用公开示例说明需求和预期结果。"
 title: "[Collaboration] "
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for exploring the tools. Use this form to describe a non-confidential workflow and the result you want.
-        欢迎交流定制需求、工作流接入或小范围试点。本 Issue 完全公开，请勿上传私有语料、客户文件、账号信息、联系方式或密钥。
-        A submission is an initial inquiry, not a paid order, quote, or delivery commitment.
+        This issue is public. Use a made-up example or public link only. Leave out contact details, credentials, customer files and private logs.
+        本表单会公开。请用虚构示例或公开链接，不要放联系方式、密钥、客户文件或私有日志。具体范围、报价和时间另行商定。
+
+        For a bug or an installation question, use the relevant tool’s issue tracker. [Report a Readme Replay result](https://github.com/jsksjosk199-lang/readme-replay/issues/new?template=field-test.yml).
   - type: dropdown
     id: area
     attributes:
       label: "Which workflow? / 需求方向"
       options:
-        - "Writing Skill / 写作 Skill 定制"
-        - "Subtitle QA / 字幕检查与审阅流程"
-        - "Document and file handoff / 文件交付与验收"
         - "README and CI / 文档和持续集成"
+        - "Subtitle QA / 字幕检查与审阅流程"
+        - "Writing Skill / 写作 Skill 定制"
+        - "Document and file handoff / 文件交付与验收"
         - "Other AI automation / 其他 AI 工作流自动化"
     validations:
       required: true
@@ -24,30 +25,23 @@ body:
     id: problem
     attributes:
       label: "What is the problem? / 当前遇到的问题"
-      description: "What is repetitive, error-prone, or time-consuming? What tools are you using now?"
-      placeholder: "Describe the workflow, input format, and where the current process fails. / 描述流程、输入格式和现有问题。"
+      description: "Describe one step that goes wrong. A public or imaginary example is enough. 用一句话说明最容易出错的环节。"
+      placeholder: "Our quickstart can exit 0 without running any tests. / 快速上手命令没跑到测试也会显示成功。"
     validations:
       required: true
   - type: textarea
     id: outcome
     attributes:
       label: "What would a useful result look like? / 期望的结果与验收标准"
-      description: "One concrete example of a successful output or check is enough."
-      placeholder: "For example, a reusable Skill, a local review report, one reviewed CI check, or a rerunnable acceptance receipt."
+      description: "What should pass, and what should be flagged? 哪种情况应该通过，哪种需要提醒？"
+      placeholder: "Pass when three required tests run. Flag a skipped test. / 三个指定测试都完成才通过，漏跑一个就提示。"
     validations:
       required: true
   - type: textarea
     id: example
     attributes:
       label: "Non-sensitive example or public link / 公开或合成样例"
-      description: "Optional. Link to public materials you have permission to use, or describe a synthetic sample. Do not paste private files."
-    validations:
-      required: false
-  - type: textarea
-    id: scale
-    attributes:
-      label: "Scope / 规模与运行环境"
-      description: "Optional. Approximate number of files, supported platform, required integrations, and pilot constraints."
+      description: "Optional. You can include a public example, runtime and approximate file count. 选填，可说明公开样例、运行环境和大致规模。"
     validations:
       required: false
   - type: checkboxes
