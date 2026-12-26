@@ -23,7 +23,7 @@ The browser finds blocks locally without executing code. In this example, a form
 <details>
 <summary>Writing, file checks and experiments · 写作、交付与实验</summary>
 
-- [Voiceprint to Skill](https://github.com/jsksjosk199-lang/voiceprint-to-skill) turns authorized writing samples into reusable style guidelines. [试读一份合成样例](https://github.com/jsksjosk199-lang/voiceprint-to-skill/blob/main/examples/authorized-sample.md)
+- [Voiceprint to Skill](https://github.com/jsksjosk199-lang/voiceprint-to-skill) turns authorized writing samples into editing rules. [Try a fictional brief · 虚构试写](https://github.com/jsksjosk199-lang/voiceprint-to-skill/blob/main/examples/print-studio.md) · [Free on Agensi · 免费版](https://www.agensi.io/skills/writing-style-guide-from-your-own-samples)
 - [Artifact Acceptance](https://jsksjosk199-lang.github.io/artifact-acceptance/) checks deliverables against a file contract. [按任务找验收工具](https://jsksjosk199-lang.github.io/artifact-acceptance/skills-zh.html)
 - [Tapspool](https://jsksjosk199-lang.github.io/tapspool/) makes clickable walkthroughs from screenshots.
 - [HoldTalk](https://github.com/jsksjosk199-lang/holdtalk) · [中文月报分页](https://github.com/jsksjosk199-lang/docx-pagebreak-skill) · [EOVS 复盘](https://github.com/jsksjosk199-lang/eovs-retro-skill)
