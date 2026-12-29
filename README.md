@@ -1,16 +1,18 @@
 # Will the first command in your README work?
 
-I build [Readme Replay](https://github.com/jsksjosk199-lang/readme-replay) to check documentation before a release. Pick an example, review the commands and compare the output at two Git commits.
+I build [Readme Replay](https://github.com/jsksjosk199-lang/readme-replay) to catch examples that exit successfully but print the wrong answer. The CLI runs a reviewed example at two Git commits and shows which line failed.
 
-[**Check your README in the browser**](https://jsksjosk199-lang.github.io/readme-replay/inspect/) · [**中文免安装试用**](https://jsksjosk199-lang.github.io/readme-replay/inspect/?lang=zh) · [Source](https://github.com/jsksjosk199-lang/readme-replay) · [Work with me](#work-with-me)
+[**Try it in the browser**](https://jsksjosk199-lang.github.io/readme-replay/inspect/?case=labels) · [**中文免安装试用**](https://jsksjosk199-lang.github.io/readme-replay/inspect/?lang=zh&case=labels) · [Download the CLI](https://github.com/jsksjosk199-lang/readme-replay/releases/latest) · [Work with me](#work-with-me)
 
-The browser finds blocks locally without executing code. In this example, a formatting hint hides `npm test` from the CLI selector. [Remove the hint](https://jsksjosk199-lang.github.io/readme-replay/inspect/?case=labels) and both commands become selectable.
+**Two commands, only one selectable.** Open the screenshot and try removing `{1}`. The browser finds both examples without running either command. You can also drop in your own Markdown file.
 
-[![Readme Replay shows a skipped npm test block and a selectable npm run docs block. The example opens in your browser.](https://raw.githubusercontent.com/jsksjosk199-lang/readme-replay/f9d301e35602396f739c31bc478553f24a9e8418/docs/inspect/preview-en.png)](https://jsksjosk199-lang.github.io/readme-replay/inspect/)
+[![The inspector skips npm test because its fence has a line-highlighting hint. Try removing the hint.](https://raw.githubusercontent.com/jsksjosk199-lang/jsksjosk199-lang/main/assets/readme-replay.png)](https://jsksjosk199-lang.github.io/readme-replay/inspect/?case=labels)
 
-**为什么值得查？** [这条真实命令](https://github.com/jsksjosk199-lang/readme-replay/blob/main/docs/field-test.md#a-one-character-documentation-fix)修复前后都返回 0，但旧版只打印单词 `now`。加上 `$`，才输出当前时间。网页可以先定位示例，审核可信项目后再用命令行验证输出。
+**What broke at line 115?** A Python quickstart expected a dataset missing from a fresh clone. [Compare the original with my proposed fix](https://github.com/jsksjosk199-lang/readme-replay/blob/v0.11.0/docs/python-examples.md#the-same-example-before-and-after-a-fix). The new example generates its own samples and prints a model explanation.
 
-[Independent CLI test](https://github.com/jsksjosk199-lang/readme-replay/issues/1#issuecomment-7475410220) · [One real CI run](https://github.com/jsksjosk199-lang/runfilm/actions/runs/51595479585) · [Try two revisions](https://jsksjosk199-lang.github.io/readme-replay/inspect/?case=moved) · [Report a result](https://github.com/jsksjosk199-lang/readme-replay/issues/new?template=field-test.yml)
+**退出码为 0，结果也可能错。** [这条命令](https://github.com/jsksjosk199-lang/readme-replay/blob/main/docs/field-test.md#a-one-character-documentation-fix)只少了一个 `$`，打印出的当前时间就变成了单词 `now`。先用网页定位示例，审核代码和依赖后，再用命令行验证输出。
+
+[Independent CLI test](https://github.com/jsksjosk199-lang/readme-replay/issues/1#issuecomment-7475410220) · [CI in action](https://github.com/jsksjosk199-lang/runfilm/actions/runs/51595479585) · [Report a result](https://github.com/jsksjosk199-lang/readme-replay/issues/new?template=field-test.yml) · [Star Readme Replay if it helped](https://github.com/jsksjosk199-lang/readme-replay)
 
 ## More tools · 其他作品
 
