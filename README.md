@@ -8,9 +8,9 @@ I build [Readme Replay](https://github.com/jsksjosk199-lang/readme-replay) to ca
 
 [![The inspector skips npm test because its fence has a line-highlighting hint. Try removing the hint.](https://raw.githubusercontent.com/jsksjosk199-lang/jsksjosk199-lang/main/assets/readme-replay.png)](https://jsksjosk199-lang.github.io/readme-replay/inspect/?case=labels)
 
-**What broke at line 115?** A Python quickstart expected a dataset missing from a fresh clone. [Compare the original with my proposed fix](https://github.com/jsksjosk199-lang/readme-replay/blob/v0.11.0/docs/python-examples.md#the-same-example-before-and-after-a-fix). The new example generates its own samples and prints a model explanation.
+**Three passes, one missing test.** [Compare two reports](https://jsksjosk199-lang.github.io/readme-replay/node-test-summary/?case=pilot). An unrelated test hid a skipped inventory check. The [NEXUS SDK guide](https://github.com/zorsimovic/nexusagent-sdk/blob/9a571fc2a902c142bd3f97b3a5d5fd572dc39843/examples/stock-watch/PILOT.md#L19-L29) credits the experiment and shows how its own local verifier checks each required case.
 
-**退出码为 0，结果也可能错。** [这条命令](https://github.com/jsksjosk199-lang/readme-replay/blob/main/docs/field-test.md#a-one-character-documentation-fix)只少了一个 `$`，打印出的当前时间就变成了单词 `now`。先用网页定位示例，审核代码和依赖后，再用命令行验证输出。
+**在 README 里选不到命令？** [试试这个例子](https://jsksjosk199-lang.github.io/readme-replay/inspect/?lang=zh&case=inline)，把行内命令改成代码块，就能选中第 4 行。RepoReady 维护者用自己的文档提出建议，随后[复试并确认改动有效](https://github.com/jsksjosk199-lang/readme-replay/issues/2#issuecomment-8194658274)。两次网页试用都有 AI 辅助。
 
 [Independent CLI test](https://github.com/jsksjosk199-lang/readme-replay/issues/1#issuecomment-7475410220) · [CI in action](https://github.com/jsksjosk199-lang/runfilm/actions/runs/51595479585) · [Report a result](https://github.com/jsksjosk199-lang/readme-replay/issues/new?template=field-test.yml) · [Star Readme Replay if it helped](https://github.com/jsksjosk199-lang/readme-replay)
 
