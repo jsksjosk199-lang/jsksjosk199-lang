@@ -35,6 +35,8 @@ I build [Readme Replay](https://github.com/jsksjosk199-lang/readme-replay) to ca
 
 ## Work with me
 
+**Open-source review · 开源实测**  In a Codex-assisted test, [Celerity’s install command](https://github.com/marius-bughiu/Celerity/issues/768) worked on .NET 10 and failed on .NET 8 and 9 with `NU1202`. [The maintainer merged the fix](https://github.com/marius-bughiu/Celerity/pull/775). 按项目目标版本选包后，分别在 .NET 8、9、10 上复测 README、入门指南和网页里的安装命令，9 组离线构建全部通过。
+
 For a README pilot, bring one public example and the result you expect. A useful first deliverable is a proposed CI check with one passing run and one controlled failure. [See a sample handoff](https://github.com/jsksjosk199-lang/readme-replay/blob/main/docs/quickstart-ci-pilot.md).
 
 **合作方向**　文档测试与 CI 接入、字幕质量检查、基于授权文本的写作 Skill、文件交付验收。先说哪一步容易出错、什么结果算通过，再商量范围、报价和时间。
