@@ -8,6 +8,8 @@ I build [Readme Replay](https://github.com/jsksjosk199-lang/readme-replay) to ca
 
 [![The inspector skips npm test because its fence has a line-highlighting hint. Try removing the hint.](https://raw.githubusercontent.com/jsksjosk199-lang/jsksjosk199-lang/main/assets/readme-replay.png)](https://jsksjosk199-lang.github.io/readme-replay/inspect/?case=labels)
 
+**[Stashpad v0.9.1](https://github.com/laaielichter/Stashpad/releases/tag/v0.9.1)** shipped the updated Chinese quick start. Both guides had three commands. Step 2 said `stashpad connect` in English and `stashpad setup` in Chinese. [Compare the two versions](https://jsksjosk199-lang.github.io/readme-replay/#translations) · [粘贴两份命令，找出第一处差异](https://jsksjosk199-lang.github.io/readme-replay/?lang=zh#translations). The [release notes](https://github.com/laaielichter/Stashpad/blob/1503842f93ab4137de0ad7aae6c5dea19d54f047/CHANGELOG.md#L10-L11) credit my Codex-assisted translation and client test notes.
+
 **Three passes, one missing test.** [Compare two reports](https://jsksjosk199-lang.github.io/readme-replay/node-test-summary/?case=pilot). An unrelated test hid a skipped inventory check. The [NEXUS SDK guide](https://github.com/zorsimovic/nexusagent-sdk/blob/9a571fc2a902c142bd3f97b3a5d5fd572dc39843/examples/stock-watch/PILOT.md#L19-L29) credits the experiment and shows how its own local verifier checks each required case.
 
 **在 README 里选不到命令？** [试试这个例子](https://jsksjosk199-lang.github.io/readme-replay/inspect/?lang=zh&case=inline)，把行内命令改成代码块，就能选中第 4 行。RepoReady 维护者用自己的文档提出建议，随后[复试并确认改动有效](https://github.com/jsksjosk199-lang/readme-replay/issues/2#issuecomment-8194658274)。两次网页试用都有 AI 辅助。
