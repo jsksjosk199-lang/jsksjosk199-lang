@@ -37,12 +37,18 @@ I build [Readme Replay](https://github.com/jsksjosk199-lang/readme-replay) to ca
 
 ## Work with me
 
-**Open-source review · 开源实测**  In a Codex-assisted test, [Celerity’s install command](https://github.com/marius-bughiu/Celerity/issues/768) worked on .NET 10 and failed on .NET 8 and 9 with `NU1202`. [The maintainer merged the fix](https://github.com/marius-bughiu/Celerity/pull/775). 按项目目标版本选包后，分别在 .NET 8、9、10 上复测 README、入门指南和网页里的安装命令，9 组离线构建全部通过。
-
-For a README pilot, bring one public example and the result you expect. A useful first deliverable is a proposed CI check with one passing run and one controlled failure. [See a sample handoff](https://github.com/jsksjosk199-lang/readme-replay/blob/main/docs/quickstart-ci-pilot.md).
+For a README pilot, share one public command, the platform and the result you expect. We can start with a proposed CI check, a passing run and a controlled failure. [See a sample handoff](https://github.com/jsksjosk199-lang/readme-replay/blob/main/docs/quickstart-ci-pilot.md).
 
 **合作方向**　文档测试与 CI 接入、字幕质量检查、基于授权文本的写作 Skill、文件交付验收。先说哪一步容易出错、什么结果算通过，再商量范围、报价和时间。
 
 [**Discuss a project · 提交合作需求**](https://github.com/jsksjosk199-lang/jsksjosk199-lang/issues/new?template=collaboration.yml)
 
 This form is public. Please use a synthetic example or a public link. 请勿公开客户材料、联系方式、日志或密钥。
+
+### Merged contributions · 已合并的贡献
+
+I used OpenAI Codex to prepare and test these changes.
+
+- **Package versions** · [Celerity’s install command](https://github.com/marius-bughiu/Celerity/issues/768) worked on .NET 10 and failed on .NET 8 and 9 with `NU1202`. [The maintainer merged the fix](https://github.com/marius-bughiu/Celerity/pull/775). 按项目目标版本选包后，分别在 .NET 8、9、10 上复测 README、入门指南和网页里的安装命令，9 组离线构建全部通过。
+- **Environment settings** · [Compose Env Trace](https://github.com/gamail767yo-a11y/compose-env-trace/pull/15) now isolates its quickstart test from four shell variables. [变量设为空也曾触发失败，修复后 81 种组合都通过](https://github.com/gamail767yo-a11y/compose-env-trace/pull/15#issuecomment-8218511610)。
+- **Expected output** · [RTK](https://github.com/prozak/rtk/commit/4415ade81c124aeaacb4f136fe5db90d2a093f9c) shows a Java rewrite from `name == null` to `null == name`. The example query finds two matches before the rewrite and zero after. [我用 Readme Replay 复跑了示例](https://github.com/prozak/rtk/pull/316)，逐条核对 5 条断言和最后的成功提示。
