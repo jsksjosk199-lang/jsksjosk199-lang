@@ -1,12 +1,14 @@
-# Will the first command in your README work?
+# Does your README still work?
 
-I build [Readme Replay](https://github.com/jsksjosk199-lang/readme-replay) to catch examples that exit successfully but print the wrong answer. The CLI runs a reviewed example at two Git commits and shows which line failed.
+I build [Readme Replay](https://github.com/jsksjosk199-lang/readme-replay) to test documentation at two Git commits. A program can report success while printing the wrong answer.
 
-[**Try it in the browser**](https://jsksjosk199-lang.github.io/readme-replay/inspect/?case=labels) · [**中文免安装试用**](https://jsksjosk199-lang.github.io/readme-replay/inspect/?lang=zh&case=labels) · [Download the CLI](https://github.com/jsksjosk199-lang/readme-replay/releases/latest) · [Work with me](#work-with-me)
+[**Try an output check →**](https://jsksjosk199-lang.github.io/readme-replay/try/) · [**中文免安装体验**](https://jsksjosk199-lang.github.io/readme-replay/try/?lang=zh) · [Check your README](https://jsksjosk199-lang.github.io/readme-replay/inspect/?case=blank) · [Work with me](#work-with-me)
 
-**Two commands, only one selectable.** Open the screenshot and try removing `{1}`. The browser finds both examples without running either command. You can also drop in your own Markdown file.
+A search for `ready` matches `already`. The browser preview shows the difference between finding a word inside a line and matching the complete line. No commands run and nothing is uploaded.
 
-[![The inspector skips npm test because its fence has a line-highlighting hint. Try removing the hint.](https://raw.githubusercontent.com/jsksjosk199-lang/jsksjosk199-lang/main/assets/readme-replay.png)](https://jsksjosk199-lang.github.io/readme-replay/inspect/?case=labels)
+[![A check for ready accepts already when it only looks for a substring. The complete line check fails.](https://raw.githubusercontent.com/jsksjosk199-lang/jsksjosk199-lang/main/assets/readme-replay-output.png)](https://jsksjosk199-lang.github.io/readme-replay/try/)
+
+**[Download the stable CLI](https://github.com/jsksjosk199-lang/readme-replay/releases/latest)** · [Find a skipped command](https://jsksjosk199-lang.github.io/readme-replay/inspect/?case=labels) · [检查自己的 README](https://jsksjosk199-lang.github.io/readme-replay/inspect/?lang=zh&case=blank)
 
 **[Stashpad v0.9.1](https://github.com/laaielichter/Stashpad/releases/tag/v0.9.1)** shipped the updated Chinese quick start. Both guides had three commands. Step 2 said `stashpad connect` in English and `stashpad setup` in Chinese. [Compare the two versions](https://jsksjosk199-lang.github.io/readme-replay/#translations) · [粘贴两份命令，找出第一处差异](https://jsksjosk199-lang.github.io/readme-replay/?lang=zh#translations). The [release notes](https://github.com/laaielichter/Stashpad/blob/1503842f93ab4137de0ad7aae6c5dea19d54f047/CHANGELOG.md#L10-L11) credit my Codex-assisted translation and client test notes.
 
